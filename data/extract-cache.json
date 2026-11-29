@@ -37630,5 +37630,15 @@
   ],
   "at": "2026-11-28T02:13:07.475Z",
   "via": "llm"
+ },
+ "hsbc:299#fd75f9f1": {
+  "merchant": "HSBC",
+  "discount": "Free luggage",
+  "validFrom": "2026-09-04",
+  "validTo": "2027-01-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-11-29T00:52:26.121Z",
+  "via": "llm"
  }
 }
