@@ -37640,5 +37640,66 @@
   "branches": [],
   "at": "2026-11-29T00:52:26.121Z",
   "via": "llm"
+ },
+ "rcbc:DMSPuregold-1126#da3d7a4c": {
+  "merchant": "Puregold",
+  "discount": "Free Del Monte Spaghetti Pack",
+  "validFrom": "2026-12-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-11-30T01:41:15.544Z",
+  "via": "llm"
+ },
+ "rcbc:lazboy-122026#e97f6484": {
+  "merchant": "La-Z-Boy",
+  "discount": "₱5,000 off + 0% installment",
+  "validFrom": "2026-11-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Arnaiz, Makati",
+    "address": "1020 A. Arnaiz Ave., San Lorenzo Village",
+    "city": "Makati City"
+   },
+   {
+    "name": "Ayala Malls Manila Bay",
+    "address": "4270 Ayala Malls Manila Bay, Pres. Diosdado Macapagal Ave., Brgy. Tambo",
+    "city": "Parañaque City"
+   },
+   {
+    "name": "SM Megamall",
+    "address": "4th Level, Mega A, SM Megamall, EDSA cor. Doña Julia Vargas Ave.",
+    "city": "Mandaluyong City"
+   },
+   {
+    "name": "Shangri-La Plaza",
+    "address": "Unit 470, Level 4, Main Wing, Shangri-La Plaza, EDSA cor. Shaw Blvd.",
+    "city": "Mandaluyong City"
+   },
+   {
+    "name": "SM City North EDSA",
+    "address": "CPP 109, Interior Zone, SM City North EDSA, Brgy. Sto. Cristo",
+    "city": "Quezon City"
+   },
+   {
+    "name": "SM MOA Square",
+    "address": "Units RI220–221, Level 2, MOA Square, Marina Way, Mall of Asia Complex",
+    "city": "Pasay City"
+   },
+   {
+    "name": "Gateway Mall 2",
+    "address": "Space 9, Level 2, Gateway Mall 2, Araneta City, Cubao",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Robinsons Magnolia",
+    "address": "Level 3, Robinsons Magnolia, Aurora Blvd. cor. Doña Hemady St., New Manila",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-11-30T01:41:16.312Z",
+  "via": "llm"
  }
 }
