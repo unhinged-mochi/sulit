@@ -37701,5 +37701,462 @@
   ],
   "at": "2026-11-30T01:41:16.312Z",
   "via": "llm"
+ },
+ "metrobank:Z5FOiBExQXuV0jQMV8zALg#9d37ac8a": {
+  "merchant": "Paradizoo",
+  "discount": "Up to 25% off",
+  "validFrom": "2026-11-01",
+  "validTo": "2027-04-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "Paradizoo",
+    "address": "Group 1 Km. 63 Panungyan Mendez Cavite",
+    "city": "Mendez, Cavite"
+   }
+  ],
+  "at": "2026-12-01T09:09:34.294Z",
+  "via": "llm"
+ },
+ "metrobank:bfBZjT4fTQCqmkqUL64Jpw#26fdca14": {
+  "merchant": "Zoori",
+  "discount": "Up to 25% off",
+  "validFrom": "2026-11-01",
+  "validTo": "2027-04-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "Zoori",
+    "address": "Group 1 Ilanin Km. 65 Barrio Neogan",
+    "city": "Tagaytay City"
+   }
+  ],
+  "at": "2026-12-01T09:09:34.574Z",
+  "via": "llm"
+ },
+ "bpi:bar-cielo-by-alta-d-tagaytay-hotel-promo#35908ed3": {
+  "merchant": "Bar Cielo by Alta D' Tagaytay Hotel",
+  "discount": "Up to 20% off",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-04-15",
+  "online": false,
+  "branches": [
+   {
+    "name": "Bar Cielo by Alta D' Tagaytay Hotel",
+    "address": "Alta D' Tagaytay Hotel, Brgy. Iruhin, East Ridge View Subdivision",
+    "city": "Tagaytay City"
+   }
+  ],
+  "at": "2026-12-01T09:09:36.177Z",
+  "via": "llm"
+ },
+ "bpi:pinnacle-resorts-and-villas-boracay-promo#f324a817": {
+  "merchant": "Pinnacle Resorts & Villas Boracay",
+  "discount": "60% off published rates",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-01T09:09:36.656Z",
+  "via": "llm"
+ },
+ "bpi:tambuli-seaside-resort-and-spa-promo#afc6f53c": {
+  "merchant": "Tambuli Seaside Resort & Spa",
+  "discount": "35% off rooms",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-01T09:09:37.088Z",
+  "via": "llm"
+ },
+ "bpi:aziza-paradise-hotel-promo#0ac5febc": {
+  "merchant": "Aziza Paradise Hotel",
+  "discount": "50% off accommodation",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-01T09:09:37.669Z",
+  "via": "llm"
+ },
+ "bpi:elijah-hotel-and-residences-promo#78813775": {
+  "merchant": "Elijah Hotel & Residences",
+  "discount": "Up to 50% off",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-01T09:09:38.826Z",
+  "via": "llm"
+ },
+ "bpi:luk-foo-palace-by-acacia-hotel-bacolod-promo#b00c4c7a": {
+  "merchant": "Luk Foo Palace by Acacia Hotel Bacolod",
+  "discount": "20% off",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [
+   {
+    "name": "Luk Foo Palace by Acacia Hotel Bacolod",
+    "address": "Burgos St. Ext., Reclamation Area",
+    "city": "Bacolod City"
+   }
+  ],
+  "at": "2026-12-01T09:09:39.051Z",
+  "via": "llm"
+ },
+ "bpi:bistro-10-by-acacia-hotel-bacolod-promo#0a196c34": {
+  "merchant": "Bistro 10 by Acacia Hotel Bacolod",
+  "discount": "20% off food and beverages",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-01T09:09:39.372Z",
+  "via": "llm"
+ },
+ "bpi:hotel-dumaguete-promo#30a967e4": {
+  "merchant": "Hotel Dumaguete",
+  "discount": "20% off published rates",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [
+   {
+    "name": "Hotel Dumaguete",
+    "address": "E.J. Blanco Drive, Piapi",
+    "city": "Dumaguete City"
+   }
+  ],
+  "at": "2026-12-01T09:09:40.284Z",
+  "via": "llm"
+ },
+ "bpi:fynn-boutique-hotel-promo#3dbb16e4": {
+  "merchant": "Fynn Boutique Hotel",
+  "discount": "35% off on Rack Rates",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-01T09:09:40.380Z",
+  "via": "llm"
+ },
+ "bpi:maison-patisserie-by-aria-hotel-and-residences-promo#c4b0541f": {
+  "merchant": "Maison Patisserie",
+  "discount": "15% off food & beverages",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-01T09:09:41.290Z",
+  "via": "llm"
+ },
+ "bpi:la-planta-promo#1eaab14b": {
+  "merchant": "La Planta",
+  "discount": "20% off",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [
+   {
+    "name": "La Planta",
+    "address": "Mabini Street, Bais City, Negros Oriental",
+    "city": "Bais City"
+   }
+  ],
+  "at": "2026-12-01T09:09:41.747Z",
+  "via": "llm"
+ },
+ "bpi:aria-hotel-and-residences-promo#056e8c01": {
+  "merchant": "Aria Hotel & Residences",
+  "discount": "50% off rack rate",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-01T09:09:42.252Z",
+  "via": "llm"
+ },
+ "bpi:rhapsody-asian-fusion-by-aria-hotel-and-residences-promo#702e728f": {
+  "merchant": "Rhapsody Asian Fusion",
+  "discount": "15% off food and beverages",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-01T09:09:42.620Z",
+  "via": "llm"
+ },
+ "bpi:acacia-hotel-bacolod-promo#521ca7e6": {
+  "merchant": "Acacia Hotel Bacolod",
+  "discount": "62% off published rates",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-01T09:09:43.021Z",
+  "via": "llm"
+ },
+ "bpi:cala-laiya-promo#9e52033f": {
+  "merchant": "Cala Laiya",
+  "discount": "20% off",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [
+   {
+    "name": "Cala Laiya",
+    "address": "Laiya-Aplaya, San Juan, Batangas",
+    "city": "San Juan, Batangas"
+   }
+  ],
+  "at": "2026-12-01T09:09:45.217Z",
+  "via": "llm"
+ },
+ "bpi:cadenza-bar-by-aria-hotel-and-residences-promo#03d2b679": {
+  "merchant": "Cadenza Bar by Aria Hotel & Residences",
+  "discount": "15% off food & beverages",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-10-14",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-01T09:09:45.842Z",
+  "via": "llm"
+ },
+ "bpi:hermosa-restaurant-by-splendido-tagaytay-hotel-and-country-club-promo#16b5b49c": {
+  "merchant": "Hermosa Restaurant by Splendido Tagaytay Hotel & Country Club",
+  "discount": "15% off",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-04-15",
+  "online": false,
+  "branches": [
+   {
+    "name": "Hermosa Restaurant by Splendido Tagaytay Hotel & Country Club",
+    "address": "Splendido Tagaytay Hotel & Country Club, Barangay Dayap-Itaas, Laurel, Batangas",
+    "city": "Laurel, Batangas"
+   }
+  ],
+  "at": "2026-12-01T09:09:46.442Z",
+  "via": "llm"
+ },
+ "bpi:la-cresta-by-alta-d-tagaytay-hotel-promo#07608753": {
+  "merchant": "La Cresta by Alta D' Tagaytay Hotel",
+  "discount": "10% off or Buy 1 Get 1",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-04-15",
+  "online": false,
+  "branches": [
+   {
+    "name": "La Cresta by Alta D' Tagaytay Hotel",
+    "address": "Alta D' Tagaytay Hotel, Brgy. Iruhin, East Ridge View Subdivision",
+    "city": "Tagaytay City"
+   }
+  ],
+  "at": "2026-12-01T09:09:47.158Z",
+  "via": "llm"
+ },
+ "bpi:ouibar-ktchn-by-radisson-red-cebu-mandaue-promo#d98a589d": {
+  "merchant": "OUIBar+KTCHN by Radisson RED Cebu Mandaue",
+  "discount": "10% off",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-04-15",
+  "online": false,
+  "branches": [
+   {
+    "name": "OUIBar+KTCHN by Radisson RED Cebu Mandaue",
+    "address": "Radisson RED Cebu Mandaue, Astra Centre, A.S. Fortuna Street, Mandaue City, Cebu",
+    "city": "Mandaue City"
+   }
+  ],
+  "at": "2026-12-01T09:09:47.256Z",
+  "via": "llm"
+ },
+ "bpi:piyo-grill-and-restaurant-promo#9c3e44fd": {
+  "merchant": "Piyo Grill & Restaurant",
+  "discount": "Free Batchoy overload",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-04-15",
+  "online": false,
+  "branches": [
+   {
+    "name": "Piyo Grill & Restaurant",
+    "address": "KM 64 Tagaytay-Nasugbu Highway, Bagong Tubig",
+    "city": "Tagaytay City, Cavite"
+   }
+  ],
+  "at": "2026-12-01T09:09:47.665Z",
+  "via": "llm"
+ },
+ "bpi:halosalo-restaurant-promo#5d78651b": {
+  "merchant": "HaloSalo Restaurant",
+  "discount": "20% off",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-04-15",
+  "online": false,
+  "branches": [
+   {
+    "name": "HaloSalo Restaurant",
+    "address": "182 Tagaytay-Calamba Road, Barangay San Jose",
+    "city": "Tagaytay City"
+   }
+  ],
+  "at": "2026-12-01T09:09:48.245Z",
+  "via": "llm"
+ },
+ "bpi:brisa-del-baguio-by-sotogrande-hotel-baguio-promo#c921698e": {
+  "merchant": "Brisa del Baguio by Sotogrande Hotel",
+  "discount": "15% off",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-04-15",
+  "online": false,
+  "branches": [
+   {
+    "name": "Brisa del Baguio by Sotogrande Hotel",
+    "address": "Sotogrande Hotel Baguio, Interior Lot 92M from Leonard Wood Road, Cabinet Hill Teacher's Camp",
+    "city": "Baguio City"
+   }
+  ],
+  "at": "2026-12-01T09:09:48.586Z",
+  "via": "llm"
+ },
+ "bpi:antigong-kahoy-tagaytay-restaurant-and-events-place-promo#54c504dd": {
+  "merchant": "Antigong Kahoy Tagaytay Restaurant & Events Place",
+  "discount": "15% off",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-04-15",
+  "online": false,
+  "branches": [
+   {
+    "name": "Antigong Kahoy Tagaytay Restaurant & Events Place",
+    "address": "J. Hernandez Street, Bucal, Silang, Cavite",
+    "city": "Silang"
+   }
+  ],
+  "at": "2026-12-01T09:09:48.688Z",
+  "via": "llm"
+ },
+ "bdo:198037#e865641e": {
+  "merchant": "Birkenstock",
+  "discount": "15% off",
+  "validFrom": "2026-09-15",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-01T09:09:49.832Z",
+  "via": "llm"
+ },
+ "bpi:aozora-japanese-restaurant-promo#604c8c3e": {
+  "merchant": "Aozora Japanese Restaurant",
+  "discount": "25% off",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-04-15",
+  "online": false,
+  "branches": [
+   {
+    "name": "Ayala Malls Serin",
+    "address": "Ayala Malls Serin, Barangay Silang Crossing East",
+    "city": "Tagaytay City"
+   },
+   {
+    "name": "Maharlika East",
+    "address": "Purok 95, Anna Marianne St, Maharlika East",
+    "city": "Tagaytay City"
+   },
+   {
+    "name": "San Jose",
+    "address": "9028 SVD Purok 162, San Jose",
+    "city": "Tagaytay City"
+   },
+   {
+    "name": "Twin Lakes Mall",
+    "address": "Twin Lakes Mall, Tagaytay-Nasugbu Highway, Barangay Dayap-Itaas, Laurel",
+    "city": "Batangas"
+   }
+  ],
+  "at": "2026-12-01T09:09:49.848Z",
+  "via": "llm"
+ },
+ "bpi:cafe-soto-promo#290fe35b": {
+  "merchant": "Cafe Soto",
+  "discount": "15% off",
+  "validFrom": "2026-10-15",
+  "validTo": "2027-04-15",
+  "online": false,
+  "branches": [
+   {
+    "name": "Baguio",
+    "address": "Sotogrande Hotel Baguio, Interior Lot 92M from Leonard Wood Road, Cabinet Hill Teacher's Camp, Baguio City",
+    "city": "Baguio City"
+   },
+   {
+    "name": "Batangas",
+    "address": "Splendido Tagaytay Hotel & Country Club, Brgy. Dayap-Itaas, Laurel, Batangas",
+    "city": "Batangas"
+   },
+   {
+    "name": "Quezon City",
+    "address": "181 Katipunan Avenue, Project 4, Quezon City",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-01T09:09:49.967Z",
+  "via": "llm"
+ },
+ "visa:181674#c637288e": {
+  "merchant": "Razer Gold",
+  "discount": "Up to 10% bonus Razer Gold",
+  "validFrom": null,
+  "validTo": null,
+  "online": true,
+  "branches": [],
+  "at": "2026-12-01T09:09:50.875Z",
+  "via": "llm"
+ },
+ "unionbank:9267#f9998ae3": {
+  "merchant": "Waterfront Hotels and Casinos",
+  "discount": "Up to 40% off stays",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-04-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "Waterfront Cebu City Hotel",
+    "address": "",
+    "city": "Cebu City"
+   },
+   {
+    "name": "Waterfront Airport Hotel Cebu",
+    "address": "",
+    "city": "Cebu"
+   },
+   {
+    "name": "Waterfront Insular Hotel Davao",
+    "address": "",
+    "city": "Davao"
+   }
+  ],
+  "at": "2026-12-01T09:09:50.981Z",
+  "via": "llm"
+ },
+ "hsbc:342#bba558e6": {
+  "merchant": "HSBC",
+  "discount": "PHP2,000 cashback + no annual fees",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-01-31",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-01T09:09:50.982Z",
+  "via": "llm"
+ },
+ "securitybank:merrier-good-deals-promo#c894895f": {
+  "merchant": null,
+  "discount": "Up to PHP15,000 eGC",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-01-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-01T09:09:51.897Z",
+  "via": "llm"
  }
 }
