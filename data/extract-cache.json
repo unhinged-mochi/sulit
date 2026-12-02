@@ -38158,5 +38158,132 @@
   "branches": [],
   "at": "2026-12-01T09:09:51.897Z",
   "via": "llm"
+ },
+ "metrobank:YLyWuzr2T_ekKAWUSDN13g#39b0fb76": {
+  "merchant": "7-Eleven",
+  "discount": "Chance to win gadgets",
+  "validFrom": "2026-10-30",
+  "validTo": "2027-03-04",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-02T15:50:11.791Z",
+  "via": "llm"
+ },
+ "eastwest:40-savings-sm-appliance-centers-24-deals-christmas#56849aa6": {
+  "merchant": "SM Appliance Center",
+  "discount": "Up to 40% savings",
+  "validFrom": "2026-12-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-02T15:50:12.540Z",
+  "via": "llm"
+ },
+ "bdo:206452#49a8c707": {
+  "merchant": "IHH Healthcare Singapore",
+  "discount": "Up to 10% off",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-11-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "Gleneagles Hospital",
+    "address": null,
+    "city": "Singapore"
+   },
+   {
+    "name": "Mount Elizabeth Novena Hospital",
+    "address": null,
+    "city": "Singapore"
+   },
+   {
+    "name": "Mount Elizabeth Orchard Hospital",
+    "address": null,
+    "city": "Singapore"
+   },
+   {
+    "name": "Parkway East Hospital Singapore",
+    "address": null,
+    "city": "Singapore"
+   }
+  ],
+  "at": "2026-12-02T15:50:12.748Z",
+  "via": "llm"
+ },
+ "bpi:somerset-central-makati-promo#c85cb42a": {
+  "merchant": "Harolds Hotel Quezon City",
+  "discount": "42% off Deluxe Room",
+  "validFrom": "2026-03-15",
+  "validTo": "2027-01-14",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-02T15:50:12.793Z",
+  "via": "llm"
+ },
+ "unionbank:8046#747d8349": {
+  "merchant": "Stoned Steaks",
+  "discount": "50% off total bill",
+  "validFrom": "2026-09-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-02T15:50:13.286Z",
+  "via": "llm"
+ },
+ "unionbank:8216#ae929e62": {
+  "merchant": "The Bistro Group",
+  "discount": "50% off",
+  "validFrom": "2026-11-28",
+  "validTo": "2026-12-05",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-02T15:50:13.604Z",
+  "via": "llm"
+ },
+ "unionbank:8047#4708b831": {
+  "merchant": "Ponce Tapas and Wine",
+  "discount": "50% off total bill",
+  "validFrom": "2026-09-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-02T15:50:14.022Z",
+  "via": "llm"
+ },
+ "rcbc:VFSGlobalJCB-1226#072f6341": {
+  "merchant": "VFS Global",
+  "discount": "50% off Premium Lounge",
+  "validFrom": "2026-12-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Makati City",
+    "address": "6th Floor, Circuit Corporate Center Tower Two, AP Reyes Street, Brgy. Carmona, Theater Drive / Hippodromo Street, Circuit Makati",
+    "city": "Makati City"
+   },
+   {
+    "name": "Parañaque City",
+    "address": "Level 3, Parqal Mall, Building 5, Diokno Avenue corner Diosdado Macapagal Blvd, Barangay Tambo",
+    "city": "Parañaque City"
+   },
+   {
+    "name": "Quezon City",
+    "address": "Level 3, Gateway Tower Mall, Araneta City, Cubao",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Davao City",
+    "address": "Davao Unit FEG 9-10, 2nd Floor, Alfresco Area, Felcris Centrale, Quimpo Boulevard, Brgy. 40-D",
+    "city": "Davao City"
+   },
+   {
+    "name": "Cebu City",
+    "address": "Level 6, Faustina Center, F. Cabahug Street, Kasambagan",
+    "city": "Cebu City"
+   }
+  ],
+  "at": "2026-12-02T15:50:14.103Z",
+  "via": "llm"
  }
 }
