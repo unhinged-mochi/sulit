@@ -38285,5 +38285,3100 @@
   ],
   "at": "2026-12-02T15:50:14.103Z",
   "via": "llm"
+ },
+ "metrobank:BjR6ETzVTja8ju6boayWPQ#6433f473": {
+  "merchant": null,
+  "discount": "Up to 55% off",
+  "validFrom": null,
+  "validTo": null,
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:22.129Z",
+  "via": "llm"
+ },
+ "metrobank:ZzSJkX-tTHSFKTfwW3j6ow#a23c892f": {
+  "merchant": "Costa Solana",
+  "discount": "40% off",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-03-31",
+  "online": true,
+  "branches": [
+   {
+    "name": "Costa Solana Quezon",
+    "address": "Sitio Sasahan, Brgy. Bantigue, Pagbilao, Quezon",
+    "city": "Pagbilao"
+   }
+  ],
+  "at": "2026-12-24T00:03:22.197Z",
+  "via": "llm"
+ },
+ "metrobank:ST-kHH_oQkOfYTByEdB0XQ#bdfe7c20": {
+  "merchant": null,
+  "discount": "Up to ₱500 cashback",
+  "validFrom": "2026-12-23",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [
+   {
+    "name": "APEX VERMOSA",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "BOOTCAMP AYALA CEBU",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "BOOTCAMP FORT",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "JORDAN STORE BGC",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "NIKE PARK AYALA CENTER CEBU",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "NIKE PARK GLORIETTA 4",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "NIKE PARK PODIUM",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "NIKE PARK ROB MANILA",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "NIKE PARK SM MOA",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "NIKE PARK SM NE",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "NIKE PARK UP TOWN",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "NIKE SM CEBU",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "REV ATC",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "REV S MAISON",
+    "address": null,
+    "city": null
+   }
+  ],
+  "at": "2026-12-24T00:03:22.990Z",
+  "via": "llm"
+ },
+ "metrobank:WcDqCy0CSwmhtoFJBanmqA#13f3b17e": {
+  "merchant": "Time & Gems",
+  "discount": "60% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2027-03-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Time & Gems",
+    "address": "2nd Flr Entertainment Mall, Mall of Asia",
+    "city": "Pasay City"
+   }
+  ],
+  "at": "2026-12-24T00:03:23.025Z",
+  "via": "llm"
+ },
+ "metrobank:RWHbrWlQT6q_yBNof2-3aw#186d3404": {
+  "merchant": "Taal Vista Hotel",
+  "discount": "15% off",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-11-30",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:23.306Z",
+  "via": "llm"
+ },
+ "metrobank:TdTJFbhhRjeiWinMutXG8Q#25ec43d3": {
+  "merchant": null,
+  "discount": null,
+  "validFrom": null,
+  "validTo": null,
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:24.026Z",
+  "via": "llm"
+ },
+ "metrobank:BBJUtS04RhubQCnRcKtNxQ#caa2d2e7": {
+  "merchant": "The Mandara Spa",
+  "discount": "Free 15-min foot massage",
+  "validFrom": "2026-11-03",
+  "validTo": "2027-04-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "The Mandara Spa BGC",
+    "address": "",
+    "city": "Taguig"
+   },
+   {
+    "name": "The Mandara Spa S Maison",
+    "address": "",
+    "city": "Pasay"
+   },
+   {
+    "name": "The Mandara Spa SM North",
+    "address": "",
+    "city": "Quezon City"
+   },
+   {
+    "name": "The Mandara Spa Park Inn By Radisson North Edsa",
+    "address": "",
+    "city": "Quezon City"
+   },
+   {
+    "name": "The Mandara Spa Park Inn By Radisson Clark Pampanga",
+    "address": "",
+    "city": "Angeles"
+   },
+   {
+    "name": "The Mandara Spa Tagaytay Hillcrest",
+    "address": "",
+    "city": "Tagaytay"
+   }
+  ],
+  "at": "2026-12-24T00:03:24.318Z",
+  "via": "llm"
+ },
+ "metrobank:Zwrzb52fRkKC08mRNAgxBw#d6a218ee": {
+  "merchant": null,
+  "discount": "0% for 6 months",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-05-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "TeamSports Iloilo",
+    "address": null,
+    "city": "Iloilo"
+   },
+   {
+    "name": "SportsCenter Robinsons Iloilo",
+    "address": null,
+    "city": "Iloilo"
+   },
+   {
+    "name": "Nike SC",
+    "address": null,
+    "city": null
+   }
+  ],
+  "at": "2026-12-24T00:03:24.494Z",
+  "via": "llm"
+ },
+ "metrobank:HI2pOUlJTFmKBl3HpJihxA#60185396": {
+  "merchant": "Zest Skin Lounge",
+  "discount": "Free treatment with purchase",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [
+   {
+    "name": "Zest Skin Lounge",
+    "address": "Bridgetowne Boulevard corner C-5 Road, Bridgetowne Destination Estate",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-24T00:03:25.041Z",
+  "via": "llm"
+ },
+ "metrobank:LY8lChvRRLCLQ8uviXLsUQ#ebe189b6": {
+  "merchant": "Nail Addik by Creative Nails",
+  "discount": "15% off nail extensions",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-02-26",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:25.362Z",
+  "via": "llm"
+ },
+ "metrobank:ekfIMnRLRKCmYAlNc-9XjQ#1519d234": {
+  "merchant": "JAL Yoga Philippines",
+  "discount": "15% off",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-05-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "JAL Yoga Alabang",
+    "address": "GF One Trium Tower, Filinvest Ave., Alabang",
+    "city": "Muntinlupa City"
+   },
+   {
+    "name": "JALYoga Makati",
+    "address": "6F Finman Centre, 131 Tordesillas St., Salcedo Village, Brgy. Bel-Air",
+    "city": "Makati City"
+   },
+   {
+    "name": "JAL Yoga Greenhills",
+    "address": "20F Primex Tower, EDSA cor. Connecticut, Greenhills",
+    "city": "San Juan City"
+   }
+  ],
+  "at": "2026-12-24T00:03:25.479Z",
+  "via": "llm"
+ },
+ "metrobank:FUejK3k4Tnu9ChoidMg3KQ#e967d0c7": {
+  "merchant": "Sheen Salon",
+  "discount": "10% off",
+  "validFrom": "2026-11-03",
+  "validTo": "2027-04-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "Sheen Salon",
+    "address": "40B Jupiter Street, Barangay Bel-Air",
+    "city": "Makati City"
+   }
+  ],
+  "at": "2026-12-24T00:03:26.065Z",
+  "via": "llm"
+ },
+ "metrobank:CnvjEwzTT9Ww3I3hMpmi9A#0193ea83": {
+  "merchant": "The Vegan Grocer",
+  "discount": "Free Veggie Chicharon",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-11-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "San Juan",
+    "address": "201 Recto St., Brgy Addition Hills",
+    "city": "San Juan City"
+   },
+   {
+    "name": "Las Piñas",
+    "address": "Evia Lifestyle Center, GF Market Liberty",
+    "city": "Las Piñas City"
+   }
+  ],
+  "at": "2026-12-24T00:03:26.196Z",
+  "via": "llm"
+ },
+ "metrobank:KJFSF9qcSGGcoMQC_qhjmQ#eab84139": {
+  "merchant": "Ksy beauty and wellness",
+  "discount": "10% off",
+  "validFrom": "2026-11-01",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:26.405Z",
+  "via": "llm"
+ },
+ "metrobank:N8A1BnKtT8i_ljD587-gsQ#717348bd": {
+  "merchant": "Good Day Manila",
+  "discount": "10% off",
+  "validFrom": "2026-11-03",
+  "validTo": "2027-04-30",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:03:26.877Z",
+  "via": "llm"
+ },
+ "metrobank:A9vuj-K7TzW7yJDSDwlY2A#79326624": {
+  "merchant": "By Narra",
+  "discount": "10% off",
+  "validFrom": "2026-11-03",
+  "validTo": "2027-04-30",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:03:27.276Z",
+  "via": "llm"
+ },
+ "metrobank:clEPzTowSliCXKNCgg6rbA#6ef61973": {
+  "merchant": "Pick and Click Flower Shop",
+  "discount": "10% off",
+  "validFrom": "2026-11-01",
+  "validTo": "2027-04-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "Pick and Click Flower Shop",
+    "address": "1006 M. Dela Fuente St. Brgy. 476, Sampaloc",
+    "city": "Manila"
+   }
+  ],
+  "at": "2026-12-24T00:03:27.412Z",
+  "via": "llm"
+ },
+ "metrobank:ajs0G1qnRveNBFvvM0Ksew#82973d99": {
+  "merchant": "Tulips Massage and Spa",
+  "discount": "10% off",
+  "validFrom": "2026-11-01",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [
+   {
+    "name": "Tulips Massage and Spa",
+    "address": "Sta. Cruz St. Poblacion 3",
+    "city": "Bauan, Batangas"
+   }
+  ],
+  "at": "2026-12-24T00:03:27.977Z",
+  "via": "llm"
+ },
+ "metrobank:CBL6kYFjTuKcXcrrzkZ9hg#931b8573": {
+  "merchant": "Easethetic Dental Lounge",
+  "discount": "Up to 70% off",
+  "validFrom": "2026-11-03",
+  "validTo": "2027-04-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "Easethetic Dental Lounge",
+    "address": "37 Don A. Roces Ave., Brgy. Paligsahan",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-24T00:03:28.110Z",
+  "via": "llm"
+ },
+ "metrobank:OSKABZ9mQ3-_5lceQAL4Xw#25919933": {
+  "merchant": "Dermstead",
+  "discount": "20% off",
+  "validFrom": "2026-11-03",
+  "validTo": "2027-04-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "Dermstead",
+    "address": "860 Tropical Ave., BF International",
+    "city": "Las Piñas City"
+   }
+  ],
+  "at": "2026-12-24T00:03:28.531Z",
+  "via": "llm"
+ },
+ "metrobank:cjYXWh9iTAGE5Xqg7OykQg#cc04a0ef": {
+  "merchant": "Armoury PH",
+  "discount": "35% off",
+  "validFrom": "2026-11-03",
+  "validTo": "2027-04-30",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:03:28.925Z",
+  "via": "llm"
+ },
+ "metrobank:NimtHo9fTNeJGxXfQj2_dA#631efef6": {
+  "merchant": "Binhi Diamonds",
+  "discount": "0% for 6 months",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-01-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Binhi Diamonds",
+    "address": "Level 3, TriNoma, EDSA corner North Avenue",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-24T00:03:29.060Z",
+  "via": "llm"
+ },
+ "metrobank:Pts5GXEjTwmwmCyny42vUQ#85e5d150": {
+  "merchant": "Helios",
+  "discount": "0% for 24 months",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:29.646Z",
+  "via": "llm"
+ },
+ "metrobank:Ki_W1HW4T-eF99iHlZuk7A#e6beb7cf": {
+  "merchant": null,
+  "discount": "Up to 50% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-10-31",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:03:29.992Z",
+  "via": "llm"
+ },
+ "metrobank:G04a3uQfSnKs9JlnSTqkaw#3980a14b": {
+  "merchant": "Harvest Hotel",
+  "discount": "40% off",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-03-31",
+  "online": true,
+  "branches": [
+   {
+    "name": "Harvest Hotel",
+    "address": "1179 Del Pilar Street",
+    "city": "Cabanatuan City"
+   }
+  ],
+  "at": "2026-12-24T00:03:30.228Z",
+  "via": "llm"
+ },
+ "metrobank:CdxD6dZISjWPQsWeFJHyqg#11415b6b": {
+  "merchant": "Lime Resort Manila",
+  "discount": "Up to 55% off",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-05-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Lime Resort Manila",
+    "address": "Atang Dela Rama Street, Seascape Village",
+    "city": "Pasay City"
+   }
+  ],
+  "at": "2026-12-24T00:03:30.591Z",
+  "via": "llm"
+ },
+ "metrobank:Uw1GcxhWTdWJk1HUt3hT3A#7cfc2ebb": {
+  "merchant": "Rosa Clará",
+  "discount": "10% off plus free gift",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [
+   {
+    "name": "Rosa Clará",
+    "address": "The Residences at Greenbelt Manila Tower, Esperanza Street corner Greenbelt Drive, Ayala Center",
+    "city": "Makati City"
+   }
+  ],
+  "at": "2026-12-24T00:03:30.892Z",
+  "via": "llm"
+ },
+ "metrobank:KBXKUyTNRzKRJ-eTLiX_hg#ee064f37": {
+  "merchant": "Shoot 360 Galleria",
+  "discount": "0% for 3 months",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [
+   {
+    "name": "Shoot 360 Galleria",
+    "address": "Level 3 Robinsons Galleria, Ortigas Avenue corner EDSA, Ugong Norte",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-24T00:03:31.182Z",
+  "via": "llm"
+ },
+ "metrobank:HdkPRWJYT-O7DE63dPiW9w#347a9683": {
+  "merchant": "Shū Reflexology",
+  "discount": "15% off",
+  "validFrom": "2026-11-03",
+  "validTo": "2027-01-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "San Juan",
+    "address": "TNA Building, JAS, Brgy. Little Baguio, San Juan",
+    "city": "San Juan"
+   },
+   {
+    "name": "Sct. Rallos",
+    "address": "37 Scout Rallos Street, Laging Handa, Diliman, Quezon City",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Pasig",
+    "address": "4/F One Inifinite Loop Building, 147 Pasig Boulevard, Pasig City",
+    "city": "Pasig"
+   },
+   {
+    "name": "Makati",
+    "address": "3/F 58 Jupiter Building, Bel-Air Village, Jupiter, Makati",
+    "city": "Makati"
+   }
+  ],
+  "at": "2026-12-24T00:03:31.789Z",
+  "via": "llm"
+ },
+ "metrobank:TqwE9-qNScu0VG7xPjK-rg#c4049028": {
+  "merchant": "Donna Chang",
+  "discount": "10% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2027-03-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "The Shoppes, Mckinley West",
+    "address": "The Shoppes, Mckinley West",
+    "city": "Taguig"
+   },
+   {
+    "name": "Festival Supermall",
+    "address": "Festival Supermall",
+    "city": "Alabang, Muntinlupa"
+   },
+   {
+    "name": "Ayala Mall Manila Bay",
+    "address": "Ayala Mall Manila Bay",
+    "city": "Parañaque"
+   }
+  ],
+  "at": "2026-12-24T00:03:31.880Z",
+  "via": "llm"
+ },
+ "metrobank:J5BukGnqR3a8Blpi6t3SHg#587610d8": {
+  "merchant": "Club Nalu La Union",
+  "discount": "40% off",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-03-31",
+  "online": true,
+  "branches": [
+   {
+    "name": "Club Nalu La Union",
+    "address": "Baroro, Bacnotan, La Union",
+    "city": "Bacnotan, La Union"
+   }
+  ],
+  "at": "2026-12-24T00:03:32.358Z",
+  "via": "llm"
+ },
+ "metrobank:CDwvA_EyTjqzXYap4_6u8A#d93629f3": {
+  "merchant": "Studio 300",
+  "discount": "50% off play",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:32.522Z",
+  "via": "llm"
+ },
+ "metrobank:bdAPH7CPSYG6pgdKHYk_Wg#74cb5744": {
+  "merchant": "Nuthera",
+  "discount": "15% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2027-03-31",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:03:32.767Z",
+  "via": "llm"
+ },
+ "metrobank:KUaCQGEkSrigrkPTzrUJKA#b4393261": {
+  "merchant": "Swng Golf & Lounge",
+  "discount": "Free 1-hour golf bay",
+  "validFrom": "2026-11-03",
+  "validTo": "2027-01-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Swng Golf & Lounge",
+    "address": "Unit 3A 97 Don A Roces, Diliman",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-24T00:03:33.380Z",
+  "via": "llm"
+ },
+ "metrobank:dxxbR9YRSpiEVIRwm6A-fQ#da6b7073": {
+  "merchant": "WiFly",
+  "discount": "20% off + free delivery",
+  "validFrom": "2026-10-01",
+  "validTo": "2027-03-31",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:03:33.660Z",
+  "via": "llm"
+ },
+ "metrobank:b5u64j9jRuGzGYowFfyWvw#084e181d": {
+  "merchant": "Bee Happy Crafts",
+  "discount": "10% off",
+  "validFrom": "2026-11-03",
+  "validTo": "2027-01-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Be Happy Caloocan",
+    "address": "2/F Ziti Center Mall, 7th. Ave., Bgy 103",
+    "city": "Caloocan City"
+   },
+   {
+    "name": "Bee Happy Makati",
+    "address": "Craft MNL Studio, Unit LL02 Gallery Drive Ayala Malls Circuit",
+    "city": "Makati"
+   }
+  ],
+  "at": "2026-12-24T00:03:33.828Z",
+  "via": "llm"
+ },
+ "metrobank:AE6grxqnSISF7UevnqCo3A#73ca7693": {
+  "merchant": "Art Monster",
+  "discount": "15% off",
+  "validFrom": "2026-11-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Art Monster",
+    "address": "SM Megamall",
+    "city": "Mandaluyong"
+   }
+  ],
+  "at": "2026-12-24T00:03:34.448Z",
+  "via": "llm"
+ },
+ "metrobank:SzqBSLj0Ts2kuX7x7RIg_g#e118113b": {
+  "merchant": "Edamama",
+  "discount": "10% off",
+  "validFrom": "2026-11-01",
+  "validTo": "2027-01-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Ayala Malls Fairview Terraces",
+    "address": "",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Ayala Malls Feliz",
+    "address": "",
+    "city": "Pasig"
+   },
+   {
+    "name": "Ayala Malls Central Bloc",
+    "address": "",
+    "city": "Cebu City"
+   },
+   {
+    "name": "Ayala Malls Vertis North",
+    "address": "",
+    "city": "Quezon City"
+   },
+   {
+    "name": "BGC Uptown Mall",
+    "address": "",
+    "city": "Taguig"
+   },
+   {
+    "name": "Lucky Chinatown Mall",
+    "address": "",
+    "city": "Manila"
+   },
+   {
+    "name": "MarQuee Mall Pampanga",
+    "address": "",
+    "city": "Angeles"
+   },
+   {
+    "name": "Robinsons Antipolo",
+    "address": "",
+    "city": "Antipolo"
+   },
+   {
+    "name": "Robinsons Magnolia",
+    "address": "",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Robinsons Manila",
+    "address": "",
+    "city": "Manila"
+   }
+  ],
+  "at": "2026-12-24T00:03:34.599Z",
+  "via": "llm"
+ },
+ "metrobank:Wj7iHPOSRNmnTzQ-odAMKQ#82db6ff4": {
+  "merchant": "Core Pilates",
+  "discount": "10% off",
+  "validFrom": "2026-11-01",
+  "validTo": "2027-01-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Core Pilates",
+    "address": "Scout Tuason",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-24T00:03:34.776Z",
+  "via": "llm"
+ },
+ "metrobank:QIu85o-XRVOHvoYQwVtFcw#83e8084f": {
+  "merchant": "Keds",
+  "discount": "10% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:35.424Z",
+  "via": "llm"
+ },
+ "metrobank:SplpKYnIT8uxDpHq0spjpA#204476fc": {
+  "merchant": null,
+  "discount": null,
+  "validFrom": null,
+  "validTo": null,
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:35.425Z",
+  "via": "llm"
+ },
+ "metrobank:ewJuPoddS8unNTqDdGkqqQ#3e24fd0a": {
+  "merchant": "MBT",
+  "discount": "10% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:35.572Z",
+  "via": "llm"
+ },
+ "metrobank:VXVz4TQKTcWZWSVTgmFeow#14a46b07": {
+  "merchant": "Grab Dine Out",
+  "discount": "20% off",
+  "validFrom": "2026-12-15",
+  "validTo": "2026-12-31",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:03:36.402Z",
+  "via": "llm"
+ },
+ "metrobank:SUHbWalCQmCWikBz7_0THw#bd7aaec5": {
+  "merchant": "Traffic Footwear",
+  "discount": "Free gift",
+  "validFrom": "2026-11-03",
+  "validTo": "2027-01-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Traffic Rockwell",
+    "address": "Level R2, Powerplant Mall",
+    "city": "Makati City"
+   },
+   {
+    "name": "Traffic MOA",
+    "address": "L2 Southwing, Main Mall, SM Mall of Asia",
+    "city": "Pasay City"
+   },
+   {
+    "name": "Traffic Trinoma",
+    "address": "Level M2 Trinoma Mall",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Traffic Greenhills",
+    "address": "2nd Level GH Mall, Greenhills",
+    "city": "San Juan City"
+   },
+   {
+    "name": "Traffic SM North Edsa",
+    "address": "Upper Ground Level, SM North The Annex",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Traffic SM Seaside Cebu",
+    "address": "Lower Ground, SM Seaside",
+    "city": "Cebu City"
+   }
+  ],
+  "at": "2026-12-24T00:03:36.854Z",
+  "via": "llm"
+ },
+ "metrobank:KtWnh_4vQKmJrbPQJFhlLQ#07723b06": {
+  "merchant": "Gaming Library",
+  "discount": "10% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:37.102Z",
+  "via": "llm"
+ },
+ "metrobank:RroTlH38RzqW1GIH9sVlhw#1f4022f3": {
+  "merchant": "La Sedia Furniture-Interiors",
+  "discount": "Extra 10% off",
+  "validFrom": "2026-11-03",
+  "validTo": "2027-01-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "SM Fairview – Annex",
+    "address": "LGF Q. Hghwy cor. Regalado Ave.",
+    "city": "Quezon City"
+   },
+   {
+    "name": "SM North Edsa",
+    "address": "CPP 115A Sto. Cristo",
+    "city": "Quezon City"
+   },
+   {
+    "name": "SM Dasma",
+    "address": "LGF, Governors Drive, Sampaloc 1",
+    "city": "Dasmarinas, Cavite"
+   },
+   {
+    "name": "SM Megamall",
+    "address": "4F Bldg B, Wack Wack",
+    "city": "Mandaluyong City"
+   },
+   {
+    "name": "Shangri-La Plaza",
+    "address": "L4 Main Wing",
+    "city": "Mandaluyong City"
+   },
+   {
+    "name": "Greenhills",
+    "address": "4F Greenhills Mall, Ortigas Ave.",
+    "city": "San Juan City"
+   },
+   {
+    "name": "Eastwood",
+    "address": "4F Eastwood Mall",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Robinsons Antipolo",
+    "address": "Basement Level Northwing Exp.",
+    "city": "Antipolo City"
+   },
+   {
+    "name": "Robinsons Ermita",
+    "address": "3rd Level Robinson's Place Manila",
+    "city": "Manila"
+   },
+   {
+    "name": "Robinsons Ilocos",
+    "address": "2nd Level Expansion San Nicolas",
+    "city": "Ilocos Norte"
+   },
+   {
+    "name": "Robinsons Pangasinan",
+    "address": "2nd Level",
+    "city": "Calasiao, Pangasinan"
+   },
+   {
+    "name": "Robinsons Roxas",
+    "address": "2F Brgy. Lawaan",
+    "city": "Roxas City"
+   },
+   {
+    "name": "Robinsons Tuguegarao",
+    "address": "2nd Level",
+    "city": "Tuguegarao City, Cagayan"
+   },
+   {
+    "name": "Robinsons Santiago",
+    "address": "2nd Level, Brgy. Mabini",
+    "city": "Santiago City"
+   },
+   {
+    "name": "Robinsons Palawan",
+    "address": "2F, Brgy. San Manuel",
+    "city": "Puerto Princesa City"
+   }
+  ],
+  "at": "2026-12-24T00:03:37.388Z",
+  "via": "llm"
+ },
+ "metrobank:Q8yHPb99RLuU7XhaV_lDeA#c0942406": {
+  "merchant": "Sperry",
+  "discount": "10% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:37.569Z",
+  "via": "llm"
+ },
+ "metrobank:fAQWtI37SA-ocGHkeyGRfw#b12b9d22": {
+  "merchant": "Merrell",
+  "discount": "10% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:37.779Z",
+  "via": "llm"
+ },
+ "metrobank:HBj8-CtlSiWCFQ17oz87KQ#3d2d3bbf": {
+  "merchant": "Complex Lifestyle Store",
+  "discount": "10% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:38.129Z",
+  "via": "llm"
+ },
+ "metrobank:VcKjUINsRKO9vdgszYvVMQ#fc483d1e": {
+  "merchant": "Bascon Café",
+  "discount": "Free basket of treats",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:38.566Z",
+  "via": "llm"
+ },
+ "metrobank:ac8uSfTgQ2eNxdX643APzw#2b8c1f72": {
+  "merchant": null,
+  "discount": "₱70 cashback",
+  "validFrom": "2026-12-15",
+  "validTo": "2027-02-15",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:38.630Z",
+  "via": "llm"
+ },
+ "metrobank:UgN-PaXZRMeLBa6EviKa5Q#1ef715a1": {
+  "merchant": null,
+  "discount": "₱50 cashback",
+  "validFrom": "2026-12-15",
+  "validTo": "2027-02-15",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:38.915Z",
+  "via": "llm"
+ },
+ "metrobank:FyV8U8bfSKiNL6GF-TGluQ#1ad6c14c": {
+  "merchant": null,
+  "discount": "₱350 cashback",
+  "validFrom": "2026-12-15",
+  "validTo": "2027-02-15",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:39.432Z",
+  "via": "llm"
+ },
+ "metrobank:Zvp5PX0tQi6OA3t5ym_YrQ#6c7ac992": {
+  "merchant": null,
+  "discount": "₱30 cashback",
+  "validFrom": "2026-12-15",
+  "validTo": "2027-02-15",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:39.802Z",
+  "via": "llm"
+ },
+ "metrobank:aW2xGjfFSliBnQtOyM242g#907e3ccd": {
+  "merchant": null,
+  "discount": "₱300 cashback",
+  "validFrom": "2026-12-15",
+  "validTo": "2027-02-15",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:40.216Z",
+  "via": "llm"
+ },
+ "metrobank:FL1wdszfTB2i9NmovKhUYg#2d99af7d": {
+  "merchant": "Itamae",
+  "discount": "10% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:03:40.387Z",
+  "via": "llm"
+ },
+ "metrobank:emUaXoHORBO2ICaUKommPQ#38b4daaf": {
+  "merchant": "Philux",
+  "discount": "Up to 15% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Philux South",
+    "address": "Km. 16-17, East Service Road, Bicutan",
+    "city": "Parañaque City"
+   },
+   {
+    "name": "Philux Megamall",
+    "address": "Level 4, Mega Fashion Hall, SM Megamall",
+    "city": "Mandaluyong"
+   },
+   {
+    "name": "Philux Rockwell",
+    "address": "R3 Level, Power Plant Mall",
+    "city": "Makati"
+   },
+   {
+    "name": "Philux LRI",
+    "address": "2F, LRI Design Plaza, 210 Nicanor Garcia Street",
+    "city": "Makati City"
+   }
+  ],
+  "at": "2026-12-24T00:03:40.777Z",
+  "via": "llm"
+ },
+ "metrobank:GF5x2cftRdupu6Z4fG4SSA#d49abb49": {
+  "merchant": "Urban Traveller & Co.",
+  "discount": "15% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:41.210Z",
+  "via": "llm"
+ },
+ "metrobank:YxDU0gSSQfu_G5Q2pYBHjA#30f1d35d": {
+  "merchant": "GANT",
+  "discount": "Buy 3, Get 50% OFF",
+  "validFrom": "2026-12-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:41.555Z",
+  "via": "llm"
+ },
+ "metrobank:BQaUu5aHTN67g05QLV33rw#99540069": {
+  "merchant": "BagRx",
+  "discount": "40% off",
+  "validFrom": "2026-10-15",
+  "validTo": "2026-12-24",
+  "online": false,
+  "branches": [
+   {
+    "name": "BagRx Powerplant Mall",
+    "address": "P1 Level Powerplant Mall Rockwell Center",
+    "city": "Makati"
+   },
+   {
+    "name": "BagRx Robinsons Magnolia",
+    "address": "2/F Robinsons Magnolia",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-24T00:03:41.640Z",
+  "via": "llm"
+ },
+ "metrobank:bJMxbDQITfqZ-UEKYUK3Pw#5ecd70b6": {
+  "merchant": "CoMa Seaside Cafe Bistro",
+  "discount": "Free frappe",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "CoMa Seaside Cafe Bistro",
+    "address": "Brgy. Sto Nino Sur, Arevalo, 5000",
+    "city": "Iloilo City"
+   }
+  ],
+  "at": "2026-12-24T00:03:42.222Z",
+  "via": "llm"
+ },
+ "metrobank:DwlduIPCTtOnkK0qeHsgGw#da8dea20": {
+  "merchant": "Epic Boracay",
+  "discount": "10% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-29",
+  "online": false,
+  "branches": [
+   {
+    "name": "Epic Restaurant",
+    "address": "Beachfront, D'Mall of Boracay, Boracay Island, Malay, Aklan",
+    "city": "Malay, Aklan"
+   }
+  ],
+  "at": "2026-12-24T00:03:42.306Z",
+  "via": "llm"
+ },
+ "metrobank:EUNnvrjYS_CVPjZE2f-13A#54c9808f": {
+  "merchant": "Jaimies Cafè",
+  "discount": "15% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Jaimies Cafè",
+    "address": "#52 Circumferential Road Montevista",
+    "city": "Bacolod City"
+   }
+  ],
+  "at": "2026-12-24T00:03:42.623Z",
+  "via": "llm"
+ },
+ "metrobank:Aghq9j2wQ5K3eGoAkD6Yog#707def6a": {
+  "merchant": "Mansion De Bacolod",
+  "discount": "Free dessert",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Mansion De Bacolod",
+    "address": "111 South Lacson Street, Brgy. 40",
+    "city": "Bacolod City"
+   }
+  ],
+  "at": "2026-12-24T00:03:43.270Z",
+  "via": "llm"
+ },
+ "metrobank:DzcUhrKdSa6AAJXhtDjXYA#6d4034ab": {
+  "merchant": "Lemoni Café & Restaurant",
+  "discount": "10% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-29",
+  "online": false,
+  "branches": [
+   {
+    "name": "Lemoni Café & Restaurant",
+    "address": "Phase 4 D'mall, Balabag, Boracay Island, Malay",
+    "city": "Aklan"
+   }
+  ],
+  "at": "2026-12-24T00:03:43.302Z",
+  "via": "llm"
+ },
+ "metrobank:V32cX_K1RQu_MM4g9JnCwg#e904e3fb": {
+  "merchant": "Landers Superstore",
+  "discount": "Free 1-year premium membership",
+  "validFrom": "2026-12-12",
+  "validTo": "2027-01-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:43.492Z",
+  "via": "llm"
+ },
+ "metrobank:UAOaRbeiQzOq19LvqrzMTg#5236c899": {
+  "merchant": "Bambulo",
+  "discount": "Free dessert",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Bambulo",
+    "address": "Valencia Rd, Bacong, 6216 Negros Oriental",
+    "city": "Bacong"
+   }
+  ],
+  "at": "2026-12-24T00:03:44.170Z",
+  "via": "llm"
+ },
+ "metrobank:De_4fuf8SMGpzdEkI-YA3Q#0c719b9c": {
+  "merchant": "Apollo Restaurant",
+  "discount": "10% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:44.249Z",
+  "via": "llm"
+ },
+ "metrobank:Y26OqIRpR9mic32GEgT5DQ#33f11645": {
+  "merchant": null,
+  "discount": "20% off",
+  "validFrom": null,
+  "validTo": null,
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:44.420Z",
+  "via": "llm"
+ },
+ "metrobank:Fehcq6K_SuSlLCRUKBxysA#424a9737": {
+  "merchant": "After Lit Café and Bar",
+  "discount": "20% off",
+  "validFrom": "2026-11-03",
+  "validTo": "2027-04-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "After Lit Café and Bar",
+    "address": "2/F EBB Auto Service Center M. Tuazon St., Sta. Rosa Village, Brgy. Sta. Rosa",
+    "city": "Pilar, Bataan"
+   }
+  ],
+  "at": "2026-12-24T00:03:44.971Z",
+  "via": "llm"
+ },
+ "metrobank:c9XhpkskQlaQCAa7c3dBsQ#babdc666": {
+  "merchant": "Nintendo Store",
+  "discount": "0% for 6 months",
+  "validFrom": "2026-11-01",
+  "validTo": "2027-01-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Nintendo Store",
+    "address": "Level 2, SM Makati, Ayala Center",
+    "city": "Makati City"
+   }
+  ],
+  "at": "2026-12-24T00:03:45.168Z",
+  "via": "llm"
+ },
+ "metrobank:QbbYpr8DTcyVShmsayXOtw#332a2114": {
+  "merchant": "Henry's Cameras",
+  "discount": "0% for 24 months",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-05-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:45.413Z",
+  "via": "llm"
+ },
+ "metrobank:QKXgdhYsQFezGvCot6ugQA#51e2703d": {
+  "merchant": "Zoocobia",
+  "discount": "Up to 25% off",
+  "validFrom": "2026-11-01",
+  "validTo": "2027-04-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "Zoocobia",
+    "address": "Calumpang",
+    "city": "Mabalacat City, Pampanga"
+   }
+  ],
+  "at": "2026-12-24T00:03:45.890Z",
+  "via": "llm"
+ },
+ "metrobank:TsTdoN8AQw-wpTwqZOf5gA#ecb293be": {
+  "merchant": "TAG Resort Coron",
+  "discount": "20% off dining",
+  "validFrom": "2026-09-01",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [
+   {
+    "name": "TAG Resort Coron",
+    "address": "National Highway, Brgy Poblacion 6",
+    "city": "Coron, Palawan"
+   }
+  ],
+  "at": "2026-12-24T00:03:46.198Z",
+  "via": "llm"
+ },
+ "metrobank:CAOqrJXOSDitvwTmH7aLFA#424a9737": {
+  "merchant": "Hilton Clark Sun Valley Resort",
+  "discount": "20% off dining",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-05-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Hilton Clark Sun Valley Resort",
+    "address": "Jose Abad Santos Ave., Clark Freeport Zone",
+    "city": "Mabalacat, Pampanga"
+   }
+  ],
+  "at": "2026-12-24T00:03:46.411Z",
+  "via": "llm"
+ },
+ "metrobank:OSOgKPODSiK5zI84qktjAw#44bda955": {
+  "merchant": "Best Western Plus Hotel Subic",
+  "discount": "10% off",
+  "validFrom": "2026-09-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:46.845Z",
+  "via": "llm"
+ },
+ "metrobank:Wxh3tKuZSsuLrNLYkCmRlw#9375a449": {
+  "merchant": "Best Western Plus Metro Clark",
+  "discount": "10% off",
+  "validFrom": "2026-09-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:47.199Z",
+  "via": "llm"
+ },
+ "metrobank:bkJKjP3HSIy2oBUeVtketQ#99fc669e": {
+  "merchant": "Carbon Fitness",
+  "discount": "Free one-month membership",
+  "validFrom": "2026-10-01",
+  "validTo": "2027-03-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Carbon Fitness",
+    "address": "6F Upper Deck Lifestyle and Leisure Center, Ortigas Technopoint Bldg, Ortigas Home Depot, 1 Doña Julia Vargas Ave., Ugong",
+    "city": "Pasig City"
+   }
+  ],
+  "at": "2026-12-24T00:03:47.378Z",
+  "via": "llm"
+ },
+ "metrobank:NtxwN9UMSxul1yu559cdiQ#2295a94f": {
+  "merchant": "Serenease",
+  "discount": "Up to 50% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Serenease Aesthetic & Wellness Studio",
+    "address": "60 Scout Chuatoco cor Champaca St., U208 2nd flr. ReHub Building, Brgy. Roxas District",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-24T00:03:47.672Z",
+  "via": "llm"
+ },
+ "metrobank:I-8SP4u_QkupgYwLHjreaA#5d4d8daf": {
+  "merchant": "Cedar Wellness Spa",
+  "discount": "20% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2027-03-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Quezon City",
+    "address": "3F, 70 Holy Spirit Drive, Don Antonio Heights",
+    "city": "Quezon City"
+   },
+   {
+    "name": "BGC",
+    "address": "16F, Smith Bell Bldg. 20th Drive, BGC",
+    "city": "Taguig City"
+   }
+  ],
+  "at": "2026-12-24T00:03:48.185Z",
+  "via": "llm"
+ },
+ "metrobank:f2L-Y0Y2ReKc3RK-8xCC2A#aa64852c": {
+  "merchant": "Soulspace Yoga",
+  "discount": "10% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Soulspace Yoga",
+    "address": "Unit No. 25 2/F Verve One, 26th St. cor. 7th Ave., BGC",
+    "city": "Taguig City"
+   }
+  ],
+  "at": "2026-12-24T00:03:48.602Z",
+  "via": "llm"
+ },
+ "metrobank:Mi2lnY23RdmGh6Dp-Y4kQQ#7b537f03": {
+  "merchant": "Vista Care Medical Clinic and Diagnostics Center",
+  "discount": "20% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2027-03-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Vista Care Medical Clinic and Diagnostic Center",
+    "address": "2nd Floor, Units A & B, Han Lu 7 Centre, Felix Avenue, Brgy. Manggahan",
+    "city": "Pasig City"
+   },
+   {
+    "name": "Vista Care Medical Clinic and Diagnostic Center",
+    "address": "2nd Floor, Han Lu 7 Centre, Imelda Avenue",
+    "city": "Cainta, Rizal"
+   },
+   {
+    "name": "Vista Care Medical Clinic and Diagnostic Center",
+    "address": "Unit 2, Aryanna Village Center, Brgy. 175 Susano Road, Camarin",
+    "city": "Caloocan City"
+   },
+   {
+    "name": "Vista Care Medical Clinic and Diagnostic Center",
+    "address": "G-105 Alexcy One Building, President Avenue corner Gil Puyat St., BF Homes",
+    "city": "Parañaque"
+   },
+   {
+    "name": "Vista Care Medical Clinic and Diagnostic Center",
+    "address": "502 Purol 1, Brgy. Rizal, San Leonardo",
+    "city": "Nueva Ecija"
+   }
+  ],
+  "at": "2026-12-24T00:03:48.816Z",
+  "via": "llm"
+ },
+ "metrobank:Taq1pJ4wSOi3r6WWCk_H9A#46dcf492": {
+  "merchant": "Shine Dental",
+  "discount": "Up to 15% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "BGC Taguig",
+    "address": "G/F The Infinity Tower, 26th and 25th St., BGC",
+    "city": "Taguig"
+   },
+   {
+    "name": "C3 Road Caloocan",
+    "address": "40 C-3 Road, South Caloocan City",
+    "city": "Caloocan"
+   }
+  ],
+  "at": "2026-12-24T00:03:49.438Z",
+  "via": "llm"
+ },
+ "metrobank:C9eI10IyRP6w0B09mphPYw#410080f1": {
+  "merchant": "Lubay Spa",
+  "discount": "Up to 20% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Maginhawa",
+    "address": "Unit 2C La Residencia Bldg., 114 Maginhawa St.",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Matino",
+    "address": "28-B Matino St., Cor. Malumanay St., Diliman",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-24T00:03:49.610Z",
+  "via": "llm"
+ },
+ "metrobank:SzhfOMUkQcmK7wiVlQnDvA#1423872c": {
+  "merchant": "Connect Pilates",
+  "discount": "Up to 20% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2027-03-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Connect Pilates",
+    "address": "2/F Connecticut Arcade, Greenhills Shopping Center",
+    "city": "San Juan City"
+   }
+  ],
+  "at": "2026-12-24T00:03:49.815Z",
+  "via": "llm"
+ },
+ "metrobank:NK3FhTyyTJadFioQLenwSg#218bb901": {
+  "merchant": "Chloe Beauty Studio",
+  "discount": "Free press on or gel mani",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Chloe Beauty Studio",
+    "address": "Blk 3 Lot 13, Pampanga Street, Pinagsama Village",
+    "city": "Taguig"
+   }
+  ],
+  "at": "2026-12-24T00:03:50.411Z",
+  "via": "llm"
+ },
+ "metrobank:IWDFaCiGQhq6Uy2ZkyA04w#1a5d3669": {
+  "merchant": "Skin Manila",
+  "discount": "Buy 1 Take 1 on select treatments",
+  "validFrom": "2026-10-01",
+  "validTo": "2027-03-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:50.645Z",
+  "via": "llm"
+ },
+ "metrobank:bfv438u3SQqe72qNAgA5WA#324c104c": {
+  "merchant": "On Fleek Beauty Studio",
+  "discount": "Free press on or gel mani",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "On Fleek Beauty Studio",
+    "address": "Blk 9 Lot 18, AFP EP Village, Pinagsam",
+    "city": "Taguig"
+   }
+  ],
+  "at": "2026-12-24T00:03:50.676Z",
+  "via": "llm"
+ },
+ "metrobank:L_aqSv5-RD6dQQ4wUK2IrQ#7dc7b440": {
+  "merchant": "Nobu Spa",
+  "discount": "30% off",
+  "validFrom": "2026-09-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Nobu Spa",
+    "address": "Nobu Hotel, City of Dreams Manila, Aseana Blvd., corner Diosdado Macapagal Blvd.",
+    "city": "Paranaque City"
+   }
+  ],
+  "at": "2026-12-24T00:03:51.249Z",
+  "via": "llm"
+ },
+ "metrobank:WLP733bhSh-qqjw0wfWV6Q#ea95c6d7": {
+  "merchant": "Nuwa Spa",
+  "discount": "30% off",
+  "validFrom": "2026-09-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Nuwa Spa",
+    "address": "Nuwa Hotel, City of Dreams Manila, Aseana Blvd., corner Diosdado Macapagal Blvd.",
+    "city": "Paranaque City"
+   }
+  ],
+  "at": "2026-12-24T00:03:51.513Z",
+  "via": "llm"
+ },
+ "metrobank:dD4FKovfQ7WRMIse54pFZw#b688955b": {
+  "merchant": "247 Pilates",
+  "discount": "30% off membership",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "247 Pilates",
+    "address": "Unit 503, Hemady Square, 1193 E. Rodriguez Sr. Ave. cor. Hemady St.",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-24T00:03:51.854Z",
+  "via": "llm"
+ },
+ "metrobank:FWDhEJJnQqGmGmKe06EySQ#4dd199d7": {
+  "merchant": "Scenery Spa",
+  "discount": "10% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:03:52.096Z",
+  "via": "llm"
+ },
+ "metrobank:WrAyiX37TfGd9UJVKRABEA#326a7d48": {
+  "merchant": "Avignon Clinic",
+  "discount": "Up to 25% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Avignon BGC",
+    "address": "",
+    "city": "Taguig"
+   },
+   {
+    "name": "Avignon Quezon City",
+    "address": "",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Avignon Alabang",
+    "address": "",
+    "city": "Muntinlupa"
+   },
+   {
+    "name": "Avignon SM Pampanga",
+    "address": "",
+    "city": "San Fernando"
+   },
+   {
+    "name": "Avignon Camp John Hay Baguio",
+    "address": "",
+    "city": "Baguio"
+   }
+  ],
+  "at": "2026-12-24T00:03:52.528Z",
+  "via": "llm"
+ },
+ "metrobank:IEBgUgKzSM2vcOZORNe16w#2a37fa66": {
+  "merchant": "Surge Fitness + Lifestyle",
+  "discount": "Waived starter fee",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Manila Bay",
+    "address": "5th Floor, Building B, Ayala Malls Manila Bay",
+    "city": "Parañaque"
+   },
+   {
+    "name": "Naga",
+    "address": "40 Magsaysay Ave. Balatas Road, Naga City, Camarines Sur",
+    "city": "Naga"
+   },
+   {
+    "name": "Gateway Mall",
+    "address": "Level 2, Gateway Mall 2",
+    "city": "Quezon City"
+   },
+   {
+    "name": "SM BF Parañaque",
+    "address": "3rd Level Wellness Space, SM City BF Parañaque",
+    "city": "Parañaque"
+   },
+   {
+    "name": "Festival Mall",
+    "address": "Upper ground floor, Civic drive expansion wing, Festival Mall, Alabang",
+    "city": "Muntinlupa"
+   },
+   {
+    "name": "Westgate",
+    "address": "871 Filinvest City, Westgate Center, Alabang",
+    "city": "Muntinlupa"
+   },
+   {
+    "name": "Glorietta 3",
+    "address": "3/F Glorietta 3, Ayala Center",
+    "city": "Makati"
+   },
+   {
+    "name": "Jupiter",
+    "address": "120 Jupiter St. Bel-air",
+    "city": "Makati"
+   },
+   {
+    "name": "Estancia",
+    "address": "3/F Eastwing, Estancia Mall at Capitol Commons",
+    "city": "Pasig"
+   },
+   {
+    "name": "Eastwood",
+    "address": "2nd Floor, Citywalk 2, Eastwood City",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Holy Spirit",
+    "address": "70 Holy Spirit Drive cor. Paraluman St., Commonwealth",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Fairview",
+    "address": "3/F Ayala Malls, Fairview Terraces",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-24T00:03:53.459Z",
+  "via": "llm"
+ },
+ "metrobank:ZOpCfhCYQo2ac2g-MS6sbg#59cd632d": {
+  "merchant": "Love, Skin Clinic",
+  "discount": "Up to 20% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2027-03-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Love, Skin Clinic – Mitsukoshi BGC",
+    "address": "Mitsukoshi BGC",
+    "city": "Taguig"
+   }
+  ],
+  "at": "2026-12-24T00:03:54.232Z",
+  "via": "llm"
+ },
+ "metrobank:eIzZ_oxOSamG3Sned2qP7Q#89eb6c66": {
+  "merchant": "Svenson",
+  "discount": "Free scalp treatment",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Svenson Citibank Alabang",
+    "address": "Citibank Alabang",
+    "city": "Muntinlupa"
+   },
+   {
+    "name": "Svenson Yuchengco Bldg. Binondo",
+    "address": "Yuchengco Bldg., Binondo",
+    "city": "Manila"
+   },
+   {
+    "name": "Svenson Cebu Business Park",
+    "address": "Cebu Business Park",
+    "city": "Cebu City"
+   },
+   {
+    "name": "Svenson RCBC BGC",
+    "address": "RCBC, Bonifacio Global City",
+    "city": "Taguig"
+   },
+   {
+    "name": "Svenson Home Studio Greenhills",
+    "address": "Home Studio, Greenhills",
+    "city": "San Juan"
+   },
+   {
+    "name": "Svenson GT Tower Ayala",
+    "address": "GT Tower, Ayala",
+    "city": "Makati"
+   },
+   {
+    "name": "Svenson MPIRE West Ave. QC",
+    "address": "MPIRE, West Ave.",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Svenson Sapphire Corp Center",
+    "address": "Sapphire Corp Center",
+    "city": "San Fernando, Pampanga"
+   },
+   {
+    "name": "Svenson Dominic Square",
+    "address": "Dominic Square",
+    "city": "Angeles, Pampanga"
+   },
+   {
+    "name": "Svenson Victory Complex",
+    "address": "Victory Complex",
+    "city": "Lipa, Batangas"
+   }
+  ],
+  "at": "2026-12-24T00:03:54.519Z",
+  "via": "llm"
+ },
+ "metrobank:a76V2PZBSZup3pMFutWskQ#a287ac78": {
+  "merchant": "Lavande Nails & Café",
+  "discount": "15% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Lavande Nails & Café",
+    "address": "110 Legaspi Street Legaspi Village, Makati 1229",
+    "city": "Makati"
+   }
+  ],
+  "at": "2026-12-24T00:03:55.234Z",
+  "via": "llm"
+ },
+ "metrobank:H6SNz63YS2y6Qhv1xDHDdQ#a1a80170": {
+  "merchant": "Meinas Scalp Solutions",
+  "discount": "20% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Meinas SM North",
+    "address": "The Annex",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Meinas Greenhills",
+    "address": "Main Mall",
+    "city": "San Juan"
+   },
+   {
+    "name": "Meinas SM MOA",
+    "address": "North Wing",
+    "city": "Pasay"
+   }
+  ],
+  "at": "2026-12-24T00:03:55.474Z",
+  "via": "llm"
+ },
+ "metrobank:X9bpY_HQSPazUbTdQ91-KQ#4800b10a": {
+  "merchant": "Robinsons Department Store",
+  "discount": "Up to ₱300 cashback",
+  "validFrom": "2026-11-28",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [
+   {
+    "name": "Antipolo",
+    "address": null,
+    "city": "Antipolo"
+   },
+   {
+    "name": "Antique",
+    "address": null,
+    "city": "Antique"
+   },
+   {
+    "name": "Bacolod",
+    "address": null,
+    "city": "Bacolod"
+   },
+   {
+    "name": "Butuan",
+    "address": null,
+    "city": "Butuan"
+   },
+   {
+    "name": "Cabanatuan",
+    "address": null,
+    "city": "Cabanatuan"
+   },
+   {
+    "name": "Calapan",
+    "address": null,
+    "city": "Calapan"
+   },
+   {
+    "name": "Centrio",
+    "address": null,
+    "city": "Cagayan de Oro"
+   },
+   {
+    "name": "Cotabato",
+    "address": null,
+    "city": "Cotabato"
+   },
+   {
+    "name": "Davao",
+    "address": null,
+    "city": "Davao"
+   },
+   {
+    "name": "Dumaguete",
+    "address": null,
+    "city": "Dumaguete"
+   },
+   {
+    "name": "Festival Mall",
+    "address": null,
+    "city": "Alabang"
+   },
+   {
+    "name": "Fuente Cebu",
+    "address": null,
+    "city": "Cebu"
+   },
+   {
+    "name": "Galleria Cebu",
+    "address": null,
+    "city": "Cebu"
+   },
+   {
+    "name": "Galleria Ortigas",
+    "address": null,
+    "city": "Pasig"
+   },
+   {
+    "name": "Galleria South",
+    "address": null,
+    "city": "San Fernando"
+   },
+   {
+    "name": "Gapan",
+    "address": null,
+    "city": "Gapan"
+   },
+   {
+    "name": "General Santos",
+    "address": null,
+    "city": "General Santos"
+   },
+   {
+    "name": "General Trias",
+    "address": null,
+    "city": "General Trias"
+   },
+   {
+    "name": "Iligan",
+    "address": null,
+    "city": "Iligan"
+   },
+   {
+    "name": "Ilocos",
+    "address": null,
+    "city": "Ilocos"
+   },
+   {
+    "name": "Iloilo",
+    "address": null,
+    "city": "Iloilo"
+   },
+   {
+    "name": "Imus Cavite",
+    "address": null,
+    "city": "Imus"
+   },
+   {
+    "name": "Jaro Iloilo",
+    "address": null,
+    "city": "Iloilo"
+   },
+   {
+    "name": "La Union",
+    "address": null,
+    "city": "La Union"
+   },
+   {
+    "name": "Las Pinas",
+    "address": null,
+    "city": "Las Piñas"
+   },
+   {
+    "name": "Limketkai CDO",
+    "address": null,
+    "city": "Cagayan de Oro"
+   },
+   {
+    "name": "Lipa",
+    "address": null,
+    "city": "Lipa"
+   },
+   {
+    "name": "Los Banos",
+    "address": null,
+    "city": "Los Baños"
+   },
+   {
+    "name": "Magnolia",
+    "address": null,
+    "city": "Quezon City"
+   },
+   {
+    "name": "Malolos",
+    "address": null,
+    "city": "Malolos"
+   },
+   {
+    "name": "Manila",
+    "address": null,
+    "city": "Manila"
+   },
+   {
+    "name": "Metro East",
+    "address": null,
+    "city": "Pasig"
+   },
+   {
+    "name": "Naga",
+    "address": null,
+    "city": "Naga"
+   },
+   {
+    "name": "Nepo Angeles",
+    "address": null,
+    "city": "Angeles"
+   },
+   {
+    "name": "Nepo Dagupan",
+    "address": null,
+    "city": "Dagupan"
+   },
+   {
+    "name": "North Tacloban",
+    "address": null,
+    "city": "Tacloban"
+   },
+   {
+    "name": "Ormoc Leyte",
+    "address": null,
+    "city": "Ormoc"
+   },
+   {
+    "name": "Pagadian",
+    "address": null,
+    "city": "Pagadian"
+   },
+   {
+    "name": "Palawan",
+    "address": null,
+    "city": "Palawan"
+   },
+   {
+    "name": "Pangasinan",
+    "address": null,
+    "city": "Pangasinan"
+   },
+   {
+    "name": "Pavia Iloilo",
+    "address": null,
+    "city": "Iloilo"
+   },
+   {
+    "name": "Roxas",
+    "address": null,
+    "city": "Roxas"
+   },
+   {
+    "name": "Santiago",
+    "address": null,
+    "city": "Santiago"
+   },
+   {
+    "name": "Starmills Pampanga",
+    "address": null,
+    "city": "San Fernando"
+   },
+   {
+    "name": "Tacloban",
+    "address": null,
+    "city": "Tacloban"
+   },
+   {
+    "name": "Tagum",
+    "address": null,
+    "city": "Tagum"
+   },
+   {
+    "name": "Tuguegarao",
+    "address": null,
+    "city": "Tuguegarao"
+   },
+   {
+    "name": "Valencia",
+    "address": null,
+    "city": "Valencia"
+   }
+  ],
+  "at": "2026-12-24T00:03:55.609Z",
+  "via": "llm"
+ },
+ "metrobank:F0DwnU4IToCS69JJojhcuw#2be8c8bb": {
+  "merchant": "Prime Studios + Recovery",
+  "discount": "10% off",
+  "validFrom": "2026-09-01",
+  "validTo": "2027-08-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Prime Studios + Recovery",
+    "address": "G/F The Commerce Center, Commerce Avenue corner Filinvest Alabang and East Asia Drive, Filinvest Ave, Alabang",
+    "city": "Muntinlupa City"
+   }
+  ],
+  "at": "2026-12-24T00:03:56.173Z",
+  "via": "llm"
+ },
+ "metrobank:MA1SWSwmQY2O7HSIP109KA#2008ca38": {
+  "merchant": "Skinstitute",
+  "discount": "15% off",
+  "validFrom": "2026-09-01",
+  "validTo": "2027-03-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Skinstitute",
+    "address": "2nd Floor, Aysn Sports Center, P. Tuazon corner C. Benitez, Brgy. San Martin de Porres",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-24T00:03:56.533Z",
+  "via": "llm"
+ },
+ "metrobank:NkJLzW5CQWafN-Cq1gJKoQ#7947ed8d": {
+  "merchant": "Glazed Beauty Lounge",
+  "discount": "20% off",
+  "validFrom": "2026-09-01",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [
+   {
+    "name": "Glazed Beauty Lounge Antipolo",
+    "address": "Bankers Village III, Unit 6, Sumulong Highway, Brgy. Dela Paz",
+    "city": "Antipolo City"
+   },
+   {
+    "name": "Glazed Beauty Lounge Makati",
+    "address": "2/F 9553 Kalayaan Ave., Guadalupe Nuevo",
+    "city": "Makati City"
+   },
+   {
+    "name": "Glazed Beauty Lounge Marikina",
+    "address": "Unit 5, ACC Building, Sapphire corner Carmine St., SSS Village",
+    "city": "Marikina City"
+   },
+   {
+    "name": "Glazed Beauty Lounge Pasig",
+    "address": "2F, 12 San Guillermo Ave., Buting",
+    "city": "Pasig City"
+   },
+   {
+    "name": "Glazed Beauty Lounge Paranaque",
+    "address": "2/F Jimar Building, Dona Soledad Ave. Better Living Subdivision, Bicutan",
+    "city": "Paranaque City"
+   }
+  ],
+  "at": "2026-12-24T00:03:57.266Z",
+  "via": "llm"
+ },
+ "bpi:ptaa-travel-tour-expo#d0afbf7b": {
+  "merchant": null,
+  "discount": "Free entrance",
+  "validFrom": "2027-02-05",
+  "validTo": "2027-02-07",
+  "online": false,
+  "branches": [
+   {
+    "name": "SMX Convention Center",
+    "address": "Mall of Asia",
+    "city": "Pasay City"
+   }
+  ],
+  "at": "2026-12-24T00:03:58.435Z",
+  "via": "llm"
+ },
+ "bpi:trip-com-year-end-hotel-promo-2026#4b3ae8cb": {
+  "merchant": "Trip.com",
+  "discount": "10% off hotel bookings",
+  "validFrom": "2026-12-15",
+  "validTo": "2026-12-31",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:03:59.195Z",
+  "via": "llm"
+ },
+ "bpi:blims-promo#9140f1bf": {
+  "merchant": "BLIMS",
+  "discount": "10% off",
+  "validFrom": "2026-11-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:00.913Z",
+  "via": "llm"
+ },
+ "bpi:idim-diy-bakery-promo#4b61b068": {
+  "merchant": "IDIM DIY Bakery",
+  "discount": "25% off DIY cakes",
+  "validFrom": "2026-11-01",
+  "validTo": "2027-04-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "SM Megamall",
+    "address": "4/F Mega Atrium, SM Megamall",
+    "city": "Mandaluyong City"
+   },
+   {
+    "name": "SM North EDSA",
+    "address": "2/F Annex Bldg., SM North EDSA",
+    "city": "Quezon City"
+   },
+   {
+    "name": "SM Sta. Mesa",
+    "address": "4th Level, SM Sta. Mesa",
+    "city": "Quezon City"
+   },
+   {
+    "name": "SM Mall of Asia",
+    "address": "3/F North Entertainment Mall, SM Mall of Asia",
+    "city": "Pasay City"
+   }
+  ],
+  "at": "2026-12-24T00:04:02.163Z",
+  "via": "llm"
+ },
+ "bpi:metro-retail-stores-2026-wish-upon-a-car-promo#e8378da0": {
+  "merchant": "Metro Retail Stores",
+  "discount": "Chance to win a car",
+  "validFrom": "2026-11-25",
+  "validTo": "2027-02-14",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:02.208Z",
+  "via": "llm"
+ },
+ "bdo:207044#1e49d7d8": {
+  "merchant": null,
+  "discount": "10% cashback",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-01-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:03.107Z",
+  "via": "llm"
+ },
+ "bpi:waltermart-com-promo#97e79e90": {
+  "merchant": null,
+  "discount": "PHP 99 off",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-05-31",
+  "at": "2026-12-24T00:04:03.638Z",
+  "via": "regex"
+ },
+ "bdo:206879#4ada6332": {
+  "merchant": null,
+  "discount": "0% for 3 months",
+  "validFrom": "2027-01-08",
+  "validTo": "2027-01-10",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:03.945Z",
+  "via": "llm"
+ },
+ "bdo:206813#067d5bd3": {
+  "merchant": "BDO",
+  "discount": "₱8,000 welcome cashback",
+  "validFrom": "2026-12-15",
+  "validTo": "2027-01-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:03.999Z",
+  "via": "llm"
+ },
+ "bdo:206912#3c19dbd1": {
+  "merchant": null,
+  "discount": "0% for 3 months",
+  "validFrom": "2027-01-22",
+  "validTo": "2027-01-24",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:04.598Z",
+  "via": "llm"
+ },
+ "bdo:206747#f2f2da05": {
+  "merchant": "Camera Haus",
+  "discount": "0% for 24 months",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-03-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:04.820Z",
+  "via": "llm"
+ },
+ "bdo:206681#a525a157": {
+  "merchant": "True Value",
+  "discount": "Free Mr. Coffee Coffee Press",
+  "validFrom": "2026-11-15",
+  "validTo": "2027-01-15",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:05.158Z",
+  "via": "llm"
+ },
+ "bdo:193415#cd737c22": {
+  "merchant": null,
+  "discount": "Low monthly add-on rates",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:05.784Z",
+  "via": "llm"
+ },
+ "eastwest:0-forex-fee-your-eastwest-priority-infinite-visa-credit-card#3cc09615": {
+  "merchant": null,
+  "discount": "0% Forex Fee",
+  "validFrom": "2026-12-20",
+  "validTo": "2027-02-15",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:06.419Z",
+  "via": "llm"
+ },
+ "eastwest:50-savings-asian-home-appliance#a05bc929": {
+  "merchant": "Asian Home Appliance",
+  "discount": "Up to 50% off",
+  "validFrom": "2026-11-20",
+  "validTo": "2027-01-30",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:06.628Z",
+  "via": "llm"
+ },
+ "eastwest:taste-taiwan-20-savings-tien-mas#bef3fbb1": {
+  "merchant": "Tien Ma's",
+  "discount": "20% off",
+  "validFrom": "2026-12-15",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:06.842Z",
+  "via": "llm"
+ },
+ "eastwest:40-savings-family-appliance#0802d7c9": {
+  "merchant": "Family Appliance",
+  "discount": "Up to 40% savings",
+  "validFrom": "2026-11-15",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:07.460Z",
+  "via": "llm"
+ },
+ "eastwest:get-php-200-rebate-aramco-stations#59e4927e": {
+  "merchant": "Aramco",
+  "discount": "₱200 rebate",
+  "validFrom": "2026-12-15",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Aramco Station Bel Air",
+    "address": "Lot 4, Tagaytay – Sta. Rosa Road, Laguna, Bel Air, Don Jose, Sta Rosa, Laguna",
+    "city": "Santa Rosa"
+   },
+   {
+    "name": "Aramco Station Commonwealth Capitol",
+    "address": "Commonwealth Avenue, Quezon City",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-24T00:04:07.592Z",
+  "via": "llm"
+ },
+ "eastwest:php-500-savings-shopee-1212-sale#99c5bdd1": {
+  "merchant": "Shopee",
+  "discount": "Up to ₱500 off",
+  "validFrom": "2026-12-12",
+  "validTo": "2026-12-12",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:04:08.187Z",
+  "via": "llm"
+ },
+ "eastwest:33-savings-select-items-western-appliances#d68f7dd5": {
+  "merchant": "Western Appliances",
+  "discount": "Up to 33% savings",
+  "validFrom": "2026-12-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:08.404Z",
+  "via": "llm"
+ },
+ "rcbc:cfs26#9c50d527": {
+  "merchant": null,
+  "discount": "Save up to ₱25,000",
+  "validFrom": "2026-12-24",
+  "validTo": "2026-12-26",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:09.952Z",
+  "via": "llm"
+ },
+ "eastwest:0-interest-installments-perks-select-honor-handsets#926a9779": {
+  "merchant": "HONOR",
+  "discount": "0% for 12 months",
+  "validFrom": "2026-12-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Ayala Malls Manila Bay",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Festival Supermall Alabang",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Glorietta",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Lucky Chinatown Mall",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "One Ayala",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Place Ermita",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM Center Sangandaan",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Bicutan",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Caloocan",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City East Ortigas",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City North Edsa",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Novaliches",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City San Lazaro",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Sta. Mesa",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Valenzuela",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM Southmall",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Sta. Lucia East Grand Mall",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Harbor Point By Ayala Mall",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Gapan",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Place Dasmariñas",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Place Malolos",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM Center Tuguegarao Downtown",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Baliwag",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Daet",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Dasmariñas",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Laoag",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Marilao",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Masinag",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Molino",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Olongapo Downtown",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City San Mateo",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Santa Rosa",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Tanza",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Taytay",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Ayala Malls Central Bloc",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Place Pavia",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Cebu",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM Delgado",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM Seaside City Cebu",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Place Butua",
+    "address": null,
+    "city": null
+   }
+  ],
+  "at": "2026-12-24T00:04:10.106Z",
+  "via": "llm"
+ },
+ "rcbc:PAL0ins-27#1c9c2493": {
+  "merchant": "Philippine Airlines",
+  "discount": "0% for 3 months",
+  "validFrom": "2026-12-17",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:10.843Z",
+  "via": "llm"
+ },
+ "rcbc:ANA-1226#91781fcf": {
+  "merchant": "ANA",
+  "discount": "Fares from USD 220",
+  "validFrom": "2026-12-23",
+  "validTo": "2026-12-31",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:04:11.610Z",
+  "via": "llm"
+ },
+ "rcbc:SplendorUP-1226#b5469c7e": {
+  "merchant": null,
+  "discount": "Up to ₱7,000 cashback",
+  "validFrom": "2026-12-15",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:11.615Z",
+  "via": "llm"
+ },
+ "rcbc:rulls-samsung26#cefe390c": {
+  "merchant": "Rulls Cellphones & Accessories",
+  "discount": "Up to ₱10,000 off",
+  "validFrom": "2026-12-23",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Alimall",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Ayala Mall Legazpi",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Ayala Vermosa",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Bajada",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Bogo 2",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Cabanatuan",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Cabatuan",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "CB Mall Urdaneta",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Central Mall Dasma",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Cubao",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Decamall",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Ever Commonwealth",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Festival Mall Alabang",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Fishermall",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Gateway Cubao",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Grand Mall Calbayog",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "HLH Gentech Inc. HE",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "LCC Polangui",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Lotus Mall Imus",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Market Market",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Marquee Mall",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Masinag",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "McJo Barotac Nuevo",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Muntinlupa",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "One Ayala Mall",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Poblacion, Daanbantayan",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Primark Cordon",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Rob Las Piñas",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinson Antipolo",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinson Lipa",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Gapan",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons General Trias",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Imus",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Malabon",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Novaliches",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Place Antipolo",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Place Mal",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Santiago",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Starmills",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Robinsons Town Mall",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "San Carlos Town Center",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "Serin",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM Angono",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM Bacolod",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM Bacoor",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM Baliwag",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM Batangas",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM BF Parañaque",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM Calamba",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM Cauayan",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM Center San Pedro",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Bataan",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Cebu",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Consolacion",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Davao",
+    "address": null,
+    "city": null
+   },
+   {
+    "name": "SM City Fairview",
+    "address": null,
+    "city": null
+   }
+  ],
+  "at": "2026-12-24T00:04:12.386Z",
+  "via": "llm"
+ },
+ "rcbc:JCBAppleCB-1226#440b5256": {
+  "merchant": "Apple",
+  "discount": "₱200 cashback",
+  "validFrom": "2026-12-15",
+  "validTo": "2027-03-16",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:04:12.686Z",
+  "via": "llm"
+ },
+ "rcbc:PTP-1226#8efda432": {
+  "merchant": "Potico.ph",
+  "discount": "30% off + free shipping",
+  "validFrom": "2026-12-11",
+  "validTo": "2026-12-31",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:04:13.130Z",
+  "via": "llm"
+ },
+ "rcbc:JCBChoosedayRR-1226#5b8ac174": {
+  "merchant": "Red Ribbon",
+  "discount": "Free Cheesy Ensaimada 4-pc Pack",
+  "validFrom": "2026-12-04",
+  "validTo": "2027-01-26",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:13.463Z",
+  "via": "llm"
+ },
+ "rcbc:FST-1226#e56ecee8": {
+  "merchant": "Flowerstore.ph",
+  "discount": "25% off + free shipping",
+  "validFrom": "2026-12-11",
+  "validTo": "2026-12-31",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:04:13.902Z",
+  "via": "llm"
+ },
+ "rcbc:MCTopDestinations-1226#c143276e": {
+  "merchant": null,
+  "discount": "Win a trip for 2",
+  "validFrom": "2026-12-18",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:14.420Z",
+  "via": "llm"
+ },
+ "rcbc:WA36-1226#05c3f683": {
+  "merchant": "Western Appliances",
+  "discount": "Up to 36% off",
+  "validFrom": "2026-12-11",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:14.683Z",
+  "via": "llm"
+ },
+ "unionbank:9275#683b76bc": {
+  "merchant": "Rosa Clará",
+  "discount": "10% off",
+  "validFrom": "2026-12-08",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [
+   {
+    "name": "Rosa Clara Showroom",
+    "address": "The Residences at Greenbelt, Tower III, Greenbelt Drive corner Esperanza Street, Ayala Center",
+    "city": "Makati City"
+   }
+  ],
+  "at": "2026-12-24T00:04:15.019Z",
+  "via": "llm"
+ },
+ "rcbc:VISAxborder-1226#0742a4aa": {
+  "merchant": null,
+  "discount": "Win up to ₱250,000 cash rebate",
+  "validFrom": "2026-12-23",
+  "validTo": "2027-04-15",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:15.068Z",
+  "via": "llm"
+ },
+ "unionbank:9287#6f79b9ab": {
+  "merchant": "Costa Solana Quezon",
+  "discount": "40% off",
+  "validFrom": "2026-12-15",
+  "validTo": "2027-03-31",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:04:15.399Z",
+  "via": "llm"
+ },
+ "unionbank:9286#e405d596": {
+  "merchant": "Club Nalu La Union",
+  "discount": "40% off rooms",
+  "validFrom": "2026-12-15",
+  "validTo": "2027-03-31",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:04:15.721Z",
+  "via": "llm"
+ },
+ "pnb:own-your-dream-iphone-at-cash-price-with-0-installment-using-your-pnb-credit-card#065d6dce": {
+  "merchant": "Rulls",
+  "discount": "0% for 24 months",
+  "validFrom": null,
+  "validTo": null,
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:15.935Z",
+  "via": "llm"
+ },
+ "unionbank:9283#31228747": {
+  "merchant": "Trip.com",
+  "discount": "15% off hotels, 5% off flights",
+  "validFrom": "2026-12-15",
+  "validTo": "2026-12-31",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:04:16.400Z",
+  "via": "llm"
+ },
+ "pnb:enjoy-online-shopping-with-exclusive-pnb-diamond-unionpay-deals#061abe98": {
+  "merchant": "Pinduoduo",
+  "discount": "10% off",
+  "validFrom": null,
+  "validTo": "2027-02-28",
+  "online": true,
+  "branches": [],
+  "at": "2026-12-24T00:04:16.823Z",
+  "via": "llm"
+ },
+ "pnb:enjoy-up-to-10-cashback-on-your-international-finds#b818ad18": {
+  "merchant": null,
+  "discount": "Up to 10% cashback",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-02-28",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:16.947Z",
+  "via": "llm"
+ },
+ "pnb:indulge-your-japanese-cravings-at-yamato-cafe#b178fe9d": {
+  "merchant": "Yamato Café",
+  "discount": "20% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Yamato Café",
+    "address": "22 Jupiter Street, Makati City 1209",
+    "city": "Makati City"
+   }
+  ],
+  "at": "2026-12-24T00:04:17.184Z",
+  "via": "llm"
+ },
+ "pnb:enjoy-up-to-7-off-at-bic-camera#9eee1b59": {
+  "merchant": "Bic Camera",
+  "discount": "Up to 7% off",
+  "validFrom": null,
+  "validTo": "2027-04-30",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T00:04:17.639Z",
+  "via": "llm"
+ },
+ "pnb:indulge-in-wagyu-at-10-off#337f9a30": {
+  "merchant": "Kanteki Wagyu Yakiniku",
+  "discount": "10% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2027-10-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Kanteki Wagyu Yakiniku",
+    "address": "Paseo Saturnino, 6000 Cebu",
+    "city": "Cebu City"
+   }
+  ],
+  "at": "2026-12-24T00:04:17.706Z",
+  "via": "llm"
  }
 }
