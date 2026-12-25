@@ -41380,5 +41380,66 @@
   ],
   "at": "2026-12-24T00:04:17.706Z",
   "via": "llm"
+ },
+ "eastwest:save-php-400-liter-unioil#7d1aad28": {
+  "merchant": "Unioil",
+  "discount": "Up to ₱4 off per liter",
+  "validFrom": "2027-01-01",
+  "validTo": "2027-12-31",
+  "online": false,
+  "branches": [],
+  "at": "2026-12-24T23:51:15.046Z",
+  "via": "llm"
+ },
+ "eastwest:php-400-liter-aramco-stations#1cb3d289": {
+  "merchant": "Aramco",
+  "discount": "Up to ₱4 off per liter",
+  "validFrom": "2027-01-01",
+  "validTo": "2027-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Aramco Station Sucat",
+    "address": "",
+    "city": "Parañaque"
+   },
+   {
+    "name": "Aramco Station North EDSA",
+    "address": "",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Aramco Station Quezon Avenue",
+    "address": "",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Aramco Station Mindanao Avenue",
+    "address": "",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Aramco Station WSR Marcelo Green",
+    "address": "",
+    "city": "Parañaque"
+   },
+   {
+    "name": "Aramco Station NLEX",
+    "address": "",
+    "city": ""
+   },
+   {
+    "name": "Aramco Station Bel Air",
+    "address": "",
+    "city": "Laguna"
+   },
+   {
+    "name": "Aramco Station Commonwealth Capitol",
+    "address": "",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-24T23:51:15.426Z",
+  "via": "llm"
  }
 }
