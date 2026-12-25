@@ -41441,5 +41441,204 @@
   ],
   "at": "2026-12-24T23:51:15.426Z",
   "via": "llm"
+ },
+ "pnb:experience-a-lush-escape-at-john-hay-hotels-garden-wing#84368d5f": {
+  "merchant": "John Hay Hotels Garden Wing",
+  "discount": "30% off rooms",
+  "validFrom": "2026-09-28",
+  "validTo": "2027-09-27",
+  "online": false,
+  "branches": [
+   {
+    "name": "John Hay Hotels Garden Wing (Formerly The Manor)",
+    "address": "Ordonio Dr., Camp John Hay, Baguio, 2600 Benguet, Philippines",
+    "city": "Baguio"
+   }
+  ],
+  "at": "2026-12-25T23:35:34.157Z",
+  "via": "llm"
+ },
+ "eastwest:35-savings-champagne-room#3bb88c8d": {
+  "merchant": "The Champagne Room",
+  "discount": "35% off",
+  "validFrom": "2027-01-02",
+  "validTo": "2027-06-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "The Champagne Room, The Manila Hotel",
+    "address": "The Manila Hotel",
+    "city": "Metro Manila"
+   }
+  ],
+  "at": "2026-12-25T23:35:34.757Z",
+  "via": "llm"
+ },
+ "eastwest:save-35-dining-red-jade#cdc3b164": {
+  "merchant": "Red Jade",
+  "discount": "Up to 35% off dining",
+  "validFrom": "2027-01-02",
+  "validTo": "2027-06-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "Red Jade, The Manila Hotel",
+    "address": "The Manila Hotel",
+    "city": "Manila"
+   }
+  ],
+  "at": "2026-12-25T23:35:34.882Z",
+  "via": "llm"
+ },
+ "pnb:enjoy-25-off-0-interest-at-miruu#2a52ebc2": {
+  "merchant": "Miruu",
+  "discount": "25% off + 0% for 12 months",
+  "validFrom": "2026-11-20",
+  "validTo": "2027-08-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Miruu Ayala Cloverleaf",
+    "address": "4/F Ayala Malls Cloverleaf, A. Bonifacio",
+    "city": "Quezon City"
+   },
+   {
+    "name": "Miruu Robinsons Place Manila",
+    "address": "2/F Adriatico Wing, Robinsons Place Manila, Ermita",
+    "city": "Manila"
+   },
+   {
+    "name": "Miruu SM City Bicutan",
+    "address": "2/F New Wing Building B, SM City Bicutan",
+    "city": "Paranaque City"
+   },
+   {
+    "name": "Miruu SM Mall of Asia",
+    "address": "2/F North Side Entertainment Hall, SM Mall of Asia, Seaside Boulevard",
+    "city": "Pasay City"
+   }
+  ],
+  "at": "2026-12-25T23:35:35.085Z",
+  "via": "llm"
+ },
+ "eastwest:get-35-savings-buffet-dining-cafe-ilang-ilang#947dec48": {
+  "merchant": "Café Ilang-Ilang",
+  "discount": "35% off buffet",
+  "validFrom": "2027-01-02",
+  "validTo": "2027-06-30",
+  "online": false,
+  "branches": [
+   {
+    "name": "Café Ilang-Ilang",
+    "address": "The Manila Hotel",
+    "city": "Manila"
+   }
+  ],
+  "at": "2026-12-25T23:35:35.402Z",
+  "via": "llm"
+ },
+ "pnb:savor-extraordinary-japanese-flavors-at-shaburi-kintan#e5a7190d": {
+  "merchant": "Shaburi & Kintan",
+  "discount": "20% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Glorietta",
+    "address": "4th Level, Japan Town, Top of the Glo, Glorietta 2",
+    "city": "Makati City"
+   },
+   {
+    "name": "Cebu",
+    "address": "Unit BDA 1-02 Bonifacio District, F. Cabahug St., Kasambagan",
+    "city": "Cebu City"
+   },
+   {
+    "name": "Mitsukoshi",
+    "address": "Unit 205, 2nd Floor, Mitsukoshi BGC",
+    "city": "Taguig City"
+   },
+   {
+    "name": "Manila Bay",
+    "address": "Ground Floor, G243A, Asean Ave. cor. D. Macapagal Blvd., Aseana City, Brgy. Tambo",
+    "city": "Parañaque City"
+   }
+  ],
+  "at": "2026-12-25T23:35:35.849Z",
+  "via": "llm"
+ },
+ "pnb:savor-a-bowl-of-japanese-comfort-at-mitsuyado-sei-men#10e7761d": {
+  "merchant": "Mitsuyado Sei-Men",
+  "discount": "20% off",
+  "validFrom": "2026-10-01",
+  "validTo": "2026-12-31",
+  "online": false,
+  "branches": [
+   {
+    "name": "Mitsuyado Seimen Jupiter",
+    "address": "No. 22 Jupiter St. cor. Galaxy St., Brgy. Bel-Air",
+    "city": "Makati City"
+   },
+   {
+    "name": "Mitsuyado Seimen Bluebay",
+    "address": "Bluebay Walk, Metropolitan Ave.",
+    "city": "Pasay City"
+   },
+   {
+    "name": "Mitsuyado Seimen Cebu",
+    "address": "Unit BDA 1-3 Bonifacio District, F. Cabahug St., Kasambagan",
+    "city": "Cebu City"
+   },
+   {
+    "name": "Mitsuyado Seimen Mitsukoshi",
+    "address": "Unit 38, Basement 1, The Seasons Residences, 8th Avenue cor. 36th Street, North Bonifacio District",
+    "city": "Taguig City"
+   },
+   {
+    "name": "Mitsuyado Seimen Bacolod",
+    "address": "Unit 3B The Pavilions at Nara, Nara Residences by Rockwell, GM Cordova Avenue, Buri Road",
+    "city": "Bacolod City"
+   },
+   {
+    "name": "Mitsuyado Izakaya Rockwell",
+    "address": "2/F, The Proscenium Retail Row, Proscenium Residences, Rockwell Center",
+    "city": "Makati City"
+   }
+  ],
+  "at": "2026-12-25T23:35:35.933Z",
+  "via": "llm"
+ },
+ "pnb:experience-a-relaxing-stay-in-baguio-at-john-hay-hotels-forest-wing#594b0336": {
+  "merchant": "John Hay Hotels Forest Wing",
+  "discount": "30% off rooms",
+  "validFrom": "2026-09-28",
+  "validTo": "2027-09-27",
+  "online": false,
+  "branches": [
+   {
+    "name": "John Hay Hotels Forest Wing (Formerly The Forest Lodge)",
+    "address": "Ordonio Dr., Camp John Hay, Baguio, 2600 Benguet, Philippines",
+    "city": "Baguio"
+   }
+  ],
+  "at": "2026-12-25T23:35:36.188Z",
+  "via": "llm"
+ },
+ "pnb:enjoy-20-off-at-senses-nail-and-beauty#d1ab6a98": {
+  "merchant": "Senses Nail and Beauty",
+  "discount": "20% off",
+  "validFrom": "2026-10-28",
+  "validTo": "2027-10-27",
+  "online": false,
+  "branches": [
+   {
+    "name": "Senses Nail and Beauty",
+    "address": "5/F Opus Mall, Bridgetowne Blvd",
+    "city": "Quezon City"
+   }
+  ],
+  "at": "2026-12-25T23:35:36.348Z",
+  "via": "llm"
  }
 }
